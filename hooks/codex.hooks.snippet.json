@@ -1,0 +1,87 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"<ABSOLUTE_PATH_TO_TEAMBOARD_PY>\" hook"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"<ABSOLUTE_PATH_TO_TEAMBOARD_PY>\" hook"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell|AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"<ABSOLUTE_PATH_TO_TEAMBOARD_PY>\" hook"
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"<ABSOLUTE_PATH_TO_TEAMBOARD_PY>\" hook"
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "permission_prompt",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"<ABSOLUTE_PATH_TO_TEAMBOARD_PY>\" hook"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"<ABSOLUTE_PATH_TO_TEAMBOARD_PY>\" hook"
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"<ABSOLUTE_PATH_TO_TEAMBOARD_PY>\" hook"
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"<ABSOLUTE_PATH_TO_TEAMBOARD_PY>\" hook"
+          }
+        ]
+      }
+    ]
+  }
+}

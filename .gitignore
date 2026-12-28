@@ -1,0 +1,16 @@
+# Runtime coordination state
+.teamboard/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Packaging output
+dist/
+*.zip
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
